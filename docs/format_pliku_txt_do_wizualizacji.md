@@ -44,41 +44,79 @@ Oznaczenie kolorów:
 
 Przykładowy plik txt
 
-U: W W W
-W W W
-W W W
-D: Y Y Y
-Y Y Y
-Y Y Y
-F: G G G
-G G G
-G G G
-B: B B B
-B B B
-B B B
-L: O O O
-O O O
-O O O
-R: R R R
-R R R
-R R R
+U: W W W 
+   W W W 
+   W W W 
+D: Y Y Y 
+   Y Y Y 
+   Y Y Y 
+F: R R R 
+   B B B 
+   B B B 
+B: O O O 
+   G G G 
+   G G G 
+L: B B B 
+   O O O 
+   O O O 
+R: G G G 
+   R R R 
+   R R R 
 ---
-U: W W G
-W W G
-O O G
-D: Y Y B
-Y Y B
-R R B
-F: G G Y
-G G Y
-G G Y
-B: W B B
-W B B
-W B B
-L: O O O
-O O O
-Y Y Y
-R: R R R
-R R R
-W W W
+U: W W W
+   W W W
+   W W W
+D: Y Y Y
+   Y Y Y
+   Y Y Y
+F: R R R
+   R R R
+   R R R
+B: O O O
+   O O O
+   O O O
+L: B B B
+   B B B
+   B B B
+R: G G G
+   G G G
+   G G G
+---
+U: W W W
+   W W W
+   W W W
+D: Y Y Y
+   Y Y Y
+   Y Y Y
+F: R R R
+   R B R
+   R R R
+B: O O O
+   O O O
+   O O O
+L: B B B
+   B B B
+   B B B
+R: G G G
+   G G G
+   G G G
+---
+U: W W W
+   W W W
+   W W W
+D: Y Y Y
+   Y Y Y
+   Y Y Y
+F: R R R
+   R B R
+   R R R
+B: O O O
+   G O G
+   O O O
+L: B B B
+   O O O
+   O O O
+R: G G G
+   R R G
+   G R G
 ---
